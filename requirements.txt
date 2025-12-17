@@ -1,0 +1,10 @@
+streamlit
+pdfplumber
+pytesseract
+Pillow
+faiss-cpu
+sentence-transformers
+langchain
+numpy
+pandas
+tqdm
